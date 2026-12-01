@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dar El Bahdja — Haute Pâtisserie Traditionnelle Algérienne à Alger. Dziriettes, Baklawa Royale, Makrout El Louz, Tcharak Msakar, Mkhabez & Coffrets Prestige façonnés à la main." />
+  <meta name="theme-color" content="#12231c" />
+  <title>Dar El Bahdja · دار البهجة — Haute Pâtisserie Traditionnelle Algérienne</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts: Editorial Luxury Serif + Refined Sans + Classical Arabic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Barre d'annonce supérieure -->
+  <div class="topbar" role="region" aria-label="Annonce de la Maison">
+    <div class="container topbar__inner">
+      <span class="topbar__badge">Atelier d’Alger · Depuis 1984</span>
+      <p class="topbar__text">
+        Façonné à la main chaque matin au pur miel de montagne &amp; eau de fleur d’oranger distillée — Livraison soignée sur les <strong>58 Wilayas</strong>
+      </p>
+      <div class="topbar__actions">
+        <a href="#atelier-coffret" class="topbar__link">Composer un coffret</a>
+        <span class="topbar__sep" aria-hidden="true">•</span>
+        <span class="topbar__arabic" lang="ar" dir="rtl">دار البهجة للحلويات الجزائرية الأصيلة</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation Principale -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a href="#accueil" class="brand" aria-label="Dar El Bahdja — Retour à l'accueil">
+        <span class="brand__emblem" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <path d="M24 3L29 13.5L40.5 11L34.5 21L45 24L34.5 27L40.5 37L29 34.5L24 45L19 34.5L7.5 37L13.5 27L3 24L13.5 21L7.5 11L19 13.5L24 3Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+            <circle cx="24" cy="24" r="7.5" stroke="currentColor" stroke-width="1.2"/>
+            <circle cx="24" cy="24" r="2.2" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Dar El Bahdja</span>
+          <span class="brand__sub">Haute Pâtisserie d’Alger · <span lang="ar" dir="rtl">دار البهجة</span></span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a href="#collections" class="nav__link">Créations</a></li>
+          <li><a href="#savoir-faire" class="nav__link">Savoir-Faire</a></li>
+          <li><a href="#atelier-coffret" class="nav__link">Sur-Mesure</a></li>
+          <li><a href="#mariages" class="nav__link">Cérémonies</a></li>
+          <li><a href="#terroirs" class="nav__link">Terroirs</a></li>
+          <li><a href="#maison" class="nav__link">La Maison</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__tools">
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Basculer l'ambiance lumineuse ou nocturne" title="Ambiance Jour / Nuit">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="5"/>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+        </button>
+
+        <button class="cart-trigger" id="cartTrigger" type="button" aria-label="Ouvrir votre sélection gourmande">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-trigger__label">Panier</span>
+          <span class="cart-trigger__count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <ul class="mobile-menu__list">
+        <li><a href="#collections" class="mobile-menu__link">Nos Créations</a></li>
+        <li><a href="#savoir-faire" class="mobile-menu__link">Le Savoir-Faire Artisanal</a></li>
+        <li><a href="#atelier-coffret" class="mobile-menu__link">Composer Votre Coffret</a></li>
+        <li><a href="#mariages" class="mobile-menu__link">Mariages &amp; Réceptions</a></li>
+        <li><a href="#terroirs" class="mobile-menu__link">Terroirs d’Algérie</a></li>
+        <li><a href="#maison" class="mobile-menu__link">Nos Salons &amp; Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="accueil">
+    <!-- SECTION HERO : ÉDITORIAL LUXE -->
+    <section class="hero">
+      <div class="hero__pattern" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow__star" aria-hidden="true">✦</span>
+            <span>Patrimoine Culinaire d’Algérie · Haute Pâtisserie</span>
+            <span class="eyebrow__arabic" lang="ar" dir="rtl">التراث الجزائري الرفيع</span>
+          </div>
+
+          <h1 class="hero__title">
+            L’Art Joaillier du
+            <em>Gâteau Traditionnel</em>
+            Algérien.
+          </h1>
+
+          <p class="hero__lead">
+            Dans notre atelier d’Alger, chaque <strong>Dziriette</strong> ciselée à la pince, chaque losange de <strong>Baklawa Royale</strong> et chaque <strong>Makrout El Louz</strong> fondant célèbre des siècles de raffinement citadin, d’amandes torréfiées, de miel pur et d’eau de fleur d’oranger distillée au cuivre.
+          </p>
+
+          <div class="hero__cta-group">
+            <a href="#collections" class="btn btn--primary">
+              <span>Découvrir la Collection</span>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5"/>
+              </svg>
+            </a>
+            <a href="#atelier-coffret" class="btn btn--outline">
+              <span>Composer un Coffret Sur-Mesure</span>
+            </a>
+          </div>
+
+          <dl class="hero__metrics">
+            <div class="hero__metric">
+              <dt>100% Pur Amande</dt>
+              <dd>Sans arômes artificiels ni conservateurs</dd>
+            </div>
+            <div class="hero__metric">
+              <dt>Façonné Main</dt>
+              <dd>Ciselage traditionnel au <em>naqach</em></dd>
+            </div>
+            <div class="hero__metric">
+              <dt>58 Wilayas</dt>
+              <dd>Écrins rigides &amp; livraison express</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__visual reveal reveal--delay">
+          <div class="hero__arch-frame">
+            <img
+              src="assets/images/dziriette.png"
+              alt="Trois Dziriettes traditionnelles algériennes aux amandes et au miel sur un plateau en cuivre ciselé"
+              class="hero__main-img"
+              id="heroMainImg"
+            />
+            <div class="hero__caption-badge">
+              <span class="hero__caption-kicker">Pièce Signature</span>
+              <strong id="heroCaptionTitle">Dziriettes El-Bahdja</strong>
+              <span id="heroCaptionSub">Dentelle de pâte fine, amandes &amp; miel d’oranger</span>
+            </div>
+          </div>
+
+          <!-- Sélecteur interactif de pièces en aperçu -->
+          <div class="hero__thumbs" role="group" aria-label="Aperçu des pièces emblématiques">
+            <button
+              class="hero__thumb is-active"
+              type="button"
+              data-img="assets/images/dziriette.png"
+              data-alt="Trois Dziriettes traditionnelles algériennes aux amandes et au miel sur un plateau en cuivre ciselé"
+              data-title="Dziriettes El-Bahdja"
+              data-sub="Dentelle de pâte fine, amandes &amp; miel d’oranger"
+            >
+              <img src="assets/images/dziriette.png" alt="Dziriettes" />
+              <span>Dziriettes</span>
+            </button>
+
+            <button
+              class="hero__thumb"
+              type="button"
+              data-img="assets/images/baklawa-royale.png"
+              data-alt="Baklawa algérienne feuilletée à la main garnie d'amandes, de noix et d'un bouton de rose"
+              data-title="Baklawa Royale"
+              data-sub="14 feuilles étirées main, amandes, noix &amp; rose"
+            >
+              <img src="assets/images/baklawa-royale.png" alt="Baklawa Royale" />
+              <span>Baklawa</span>
+            </button>
+
+            <button
+              class="hero__thumb"
+              type="button"
+              data-img="assets/images/plateau-royal.jpg"
+              data-alt="Assortiment prestige de gâteaux algériens artisanaux : Mkhabez, Tcharak Msakar, Baklawa et Cornets pistache"
+              data-title="Écrin Impérial"
+              data-sub="Assortiment haute couture pour réceptions"
+            >
+              <img src="assets/images/plateau-royal.jpg" alt="Écrin Impérial" />
+              <span>Écrin Royal</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDEAU DÉFILANT : SIGNATURES DE L'ATELIER -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>✦ Dziriettes Ciselées Main</span>
+        <span>✦ Baklawa Algéroise 14 Feuilles</span>
+        <span>✦ Makrout El Louz Citronné</span>
+        <span>✦ Tcharak Msakar Fondant</span>
+        <span>✦ Mkhabez Glaçage Royal</span>
+        <span>✦ Makrout aux Dattes Deglet Nour</span>
+        <span>✦ Kalb El Louz à l’Eau de Fleur d’Oranger</span>
+        <span>✦ Samsa Dorée au Miel du Djurdjura</span>
+        <span>✦ Dziriettes Ciselées Main</span>
+        <span>✦ Baklawa Algéroise 14 Feuilles</span>
+        <span>✦ Makrout El Louz Citronné</span>
+        <span>✦ Tcharak Msakar Fondant</span>
+        <span>✦ Mkhabez Glaçage Royal</span>
+        <span>✦ Makrout aux Dattes Deglet Nour</span>
+        <span>✦ Kalb El Louz à l’Eau de Fleur d’Oranger</span>
+        <span>✦ Samsa Dorée au Miel du Djurdjura</span>
+      </div>
+    </div>
+
+    <!-- SECTION COLLECTIONS : CATALOGUE FILTRABLE AVEC PHOTOS RÉELLES -->
+    <section class="section collections" id="collections">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <span class="section-kicker">La Carte Haute Pâtisserie · حلوياتنا</span>
+            <h2 class="section-title">Nos Créations <em>Authentiques</em></h2>
+          </div>
+          <p class="section-desc">
+            Chaque pièce est confectionnée à la commande dans le respect absolu des proportions ancestrales : trois mesures d’amandes douces mondées pour une mesure de sucre fin, relevées de zeste de citron bio de la Mitidja et d’eau de fleur d’oranger distillée.
+          </p>
+        </div>
+
+        <!-- Filtres et recherche -->
+        <div class="catalog-controls reveal">
+          <div class="filter-pills" role="tablist" aria-label="Filtrer les pâtisseries par famille">
+            <button class="filter-pill is-active" type="button" data-filter="all" role="tab" aria-selected="true">
+              Toutes les pièces <span class="filter-pill__count">12</span>
+            </button>
+            <button class="filter-pill" type="button" data-filter="algerois" role="tab" aria-selected="false">
+              Joyaux d’Alger
+            </button>
+            <button class="filter-pill" type="button" data-filter="miel" role="tab" aria-selected="false">
+              Miel &amp; Feuilletés
+            </button>
+            <button class="filter-pill" type="button" data-filter="amandes" role="tab" aria-selected="false">
+              Sucre Glace &amp; Amandes
+            </button>
+            <button class="filter-pill" type="button" data-filter="coffrets" role="tab" aria-selected="false">
+              Coffrets &amp; Plateaux
+            </button>
+          </div>
+
+          <div class="catalog-controls__right">
+            <div class="unit-switch" role="group" aria-label="Afficher les tarifs à la pièce ou au coffret de 500g">
+              <button type="button" class="unit-switch__btn is-active" data-pricing-mode="piece">À la pièce</button>
+              <button type="button" class="unit-switch__btn" data-pricing-mode="box500">Écrin 500 g</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grille de produits injectée par JS (et pré-accessible) -->
+        <div class="products-grid" id="productsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- SECTION HÉRITAGE & SAVOIR-FAIRE -->
+    <section class="section heritage" id="savoir-faire">
+      <div class="container">
+        <div class="heritage__layout">
+          <div class="heritage__media reveal">
+            <figure class="heritage__figure heritage__figure--primary">
+              <img
+                src="assets/images/palais-casbah-alger.jpg"
+                alt="Cour intérieure à arcades mauresques et faïences de zellige d'un palais historique de la Casbah d'Alger"
+                loading="lazy"
+              />
+              <figcaption>Inspiration architecturale : les palais de la Casbah d’Alger</figcaption>
+            </figure>
+
+            <figure class="heritage__figure heritage__figure--secondary">
+              <img
+                src="assets/images/amandes-miel.jpg"
+                alt="Amandes entières torréfiées nappées d'un filet de miel doré artisanal"
+                loading="lazy"
+              />
+            </figure>
+
+            <div class="heritage__seal" aria-hidden="true">
+              <span>FAIT MAIN</span>
+              <strong>1984</strong>
+              <span>ALGER</span>
+            </div>
+          </div>
+
+          <div class="heritage__content reveal reveal--delay">
+            <span class="section-kicker">L’Âme de Dar El Bahdja · أصالة وحرفية</span>
+            <h2 class="section-title">
+              Quatre Gestes Sacrés pour une <em>Perfection Intemporelle</em>
+            </h2>
+            <p class="heritage__intro">
+              Née dans le sillage des grandes maisons familiales algéroises, <strong>Dar El Bahdja</strong> perpétue une pâtisserie de patience et de précision où la main de l’artisane ne cède jamais sa place à l’industrie.
+            </p>
+
+            <div class="pillars">
+              <article class="pillar">
+                <span class="pillar__num">01</span>
+                <div>
+                  <h3 class="pillar__title">Distillation au Cuivre — <em>Ma Zhar</em> Pur</h3>
+                  <p class="pillar__text">
+                    Chaque printemps à Blida et Koléa, les fleurs de bigaradier fraîchement cueillies à l’aube sont distillées dans nos alambics en cuivre étamé (<em>El Qattar</em>) pour offrir un parfum floral subtil et naturel.
+                  </p>
+                </div>
+              </article>
+
+              <article class="pillar">
+                <span class="pillar__num">02</span>
+                <div>
+                  <h3 class="pillar__title">Amandes Douces &amp; Pistaches Sélectionnées</h3>
+                  <p class="pillar__text">
+                    Nos amandes sont mondées, séchées sur linge de lin puis moulues finement à la pierre afin de préserver leur huile naturelle et garantir le moelleux incomparable du <em>Makrout El Louz</em> et du <em>Mkhabez</em>.
+                  </p>
+                </div>
+              </article>
+
+              <article class="pillar">
+                <span class="pillar__num">03</span>
+                <div>
+                  <h3 class="pillar__title">Dentelle de Pâte &amp; Ciselage au <em>Naqach</em></h3>
+                  <p class="pillar__text">
+                    Quatorze feuilles de pâte translucides abaissées une à une au beurre clarifié (<em>Smen</em> fin) pour notre Baklawa, et chaque rosace de Dziriette pincée à la main avec une régularité d’orfèvre.
+                  </p>
+                </div>
+              </article>
+
+              <article class="pillar">
+                <span class="pillar__num">04</span>
+                <div>
+                  <h3 class="pillar__title">Miel Pur de Montagne &amp; Repos Lent</h3>
+                  <p class="pillar__text">
+                    Dès la sortie du four, nos pâtisseries sont baignées dans un miel pur légèrement tiédi, sans sirop de glucose, puis reposent vingt-quatre heures pour que les arômes fusionnent à cœur.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPOSITEUR INTERACTIF DE COFFRET SUR-MESURE -->
+    <section class="section box-builder" id="atelier-coffret">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <span class="section-kicker">Atelier Sur-Mesure · علبة حسب الطلب</span>
+            <h2 class="section-title">Composez Votre <em>Écrin Signature</em></h2>
+          </div>
+          <p class="section-desc">
+            Choisissez la taille de votre coffret rigide doré à chaud, sélectionnez vos pièces favorites une à une, et ajoutez un ruban de satin calligraphié pour vos cadeaux d’exception.
+          </p>
+        </div>
+
+        <div class="builder reveal">
+          <!-- Colonne gauche : choix format + sélection des gâteaux -->
+          <div class="builder__config">
+            <div class="builder__step">
+              <div class="builder__step-header">
+                <span class="builder__step-num">Étape 1</span>
+                <h3>Choisissez le format de votre écrin</h3>
+              </div>
+              <div class="size-cards" id="boxSizeSelector" role="radiogroup" aria-label="Format du coffret">
+                <button type="button" class="size-card is-selected" data-capacity="12" data-base-price="3200" data-name="Écrin Découverte (12 pièces)">
+                  <span class="size-card__tag">Idéal Cadeau</span>
+                  <strong class="size-card__title">12 Pièces</strong>
+                  <span class="size-card__weight">env. 480 g</span>
+                  <span class="size-card__price">3 200 DA</span>
+                </button>
+
+                <button type="button" class="size-card" data-capacity="24" data-base-price="6100" data-name="Écrin Prestige (24 pièces)">
+                  <span class="size-card__tag">Le Plus Choisi</span>
+                  <strong class="size-card__title">24 Pièces</strong>
+                  <span class="size-card__weight">env. 960 g · 1 kg</span>
+                  <span class="size-card__price">6 100 DA</span>
+                </button>
+
+                <button type="button" class="size-card" data-capacity="36" data-base-price="8900" data-name="Plateau Royal (36 pièces)">
+                  <span class="size-card__tag">Réceptions &amp; Aïd</span>
+                  <strong class="size-card__title">36 Pièces</strong>
+                  <span class="size-card__weight">env. 1,45 kg</span>
+                  <span class="size-card__price">8 900 DA</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="builder__step">
+              <div class="builder__step-header">
+                <span class="builder__step-num">Étape 2</span>
+                <h3>Garnissez votre écrin selon vos envies</h3>
+                <button type="button" class="btn-link" id="autoFillBoxBtn" title="Remplir automatiquement avec la sélection du Chef">
+                  ✦ Sélection Signature du Chef
+                </button>
+              </div>
+
+              <div class="builder-pickers" id="builderPickers"></div>
+            </div>
+
+            <div class="builder__step">
+              <div class="builder__step-header">
+                <span class="builder__step-num">Étape 3</span>
+                <h3>Message calligraphié (offert)</h3>
+              </div>
+              <input
+                type="text"
+                id="boxGiftNote"
+                class="builder__note-input"
+                maxlength="90"
+                placeholder="Ex. : Mabrouk El Aïd, Félicitations aux mariés, Saha Ftourkoum…"
+                aria-label="Message calligraphié sur la carte accompagnant le coffret"
+              />
+            </div>
+          </div>
+
+          <!-- Colonne droite : Aperçu visuel temps réel de l'écrin -->
+          <aside class="builder__preview" aria-label="Aperçu de votre écrin personnalisé">
+            <div class="tray-card">
+              <div class="tray-card__top">
+                <div>
+                  <span class="tray-card__kicker">Votre Création</span>
+                  <h3 class="tray-card__title" id="trayTitle">Écrin Découverte (12 pièces)</h3>
+                </div>
+                <button type="button" class="tray-card__reset" id="resetBoxBtn">Vider</button>
+              </div>
+
+              <div class="tray-progress">
+                <div class="tray-progress__labels">
+                  <span id="trayCountText">0 / 12 pièces sélectionnées</span>
+                  <span id="trayPercentText">0%</span>
+                </div>
+                <div class="tray-progress__bar">
+                  <div class="tray-progress__fill" id="trayProgressFill" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <!-- Grille visuelle des alvéoles du coffret -->
+              <div class="tray-slots" id="traySlots" aria-live="polite"></div>
+
+              <div class="tray-card__footer">
+                <div class="tray-card__price-row">
+                  <span>Total du coffret</span>
+                  <strong id="trayTotalPrice">3 200 DA</strong>
+                </div>
+                <button type="button" class="btn btn--primary btn--full" id="addCustomBoxBtn" disabled>
+                  <span>Complétez les 12 pièces de l’écrin</span>
+                </button>
+                <p class="tray-card__hint">Ruban satin ivoire, feuille de soie alimentaire &amp; carte dorée inclus.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION MARIAGES, KHOTBA & GRANDES CÉRÉMONIES -->
+    <section class="section ceremonies" id="mariages">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <span class="section-kicker">Mariages, Khotba, Henné &amp; Aïd · أفراحكم</span>
+            <h2 class="section-title">L’Éclat des <em>Grandes Cérémonies</em> Algériennes</h2>
+          </div>
+          <p class="section-desc">
+            De la <em>Sniwa</em> en cuivre ciselé accompagnant le café et le thé à la menthe jusqu’aux boîtes individuelles ornées des initiales des mariés, nous signons vos instants les plus précieux.
+          </p>
+        </div>
+
+        <div class="ceremonies__bento reveal">
+          <article class="bento-card bento-card--large">
+            <img
+              src="assets/images/coffret-mariage.jpg"
+              alt="Boîte individuelle transparente de mariage algérien garnie de quatre pâtisseries fines sur assiette dorée"
+              loading="lazy"
+            />
+            <div class="bento-card__overlay">
+              <span class="bento-card__badge">Mariages &amp; Fiançailles</span>
+              <h3>Boîtes d’Invités Personnalisées</h3>
+              <p>Écrins cristal ou velours ivoire de 2 à 6 pièces, Mkhabez monogrammé à l’or alimentaire aux initiales des mariés.</p>
+              <a href="#devis-evenement" class="bento-card__cta" data-event-preset="Boîtes Mariage Personnalisées">Demander une dégustation →</a>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <img
+              src="assets/images/reception-presentoir.jpg"
+              alt="Présentoir à étages garni de Tcharak Msakar, Tcharek El Ariane et Ghribia lors d'une réception"
+              loading="lazy"
+            />
+            <div class="bento-card__overlay">
+              <span class="bento-card__badge">Buffets Royaux</span>
+              <h3>Présentoirs &amp; Tables d’Honneur</h3>
+              <p>Mise en scène complète avec serviteurs ciselés pour vos soirées de Henné, Khotba et réceptions officielles.</p>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <img
+              src="assets/images/the-menthe-cuivre.jpg"
+              alt="Service à thé traditionnel en métal ciselé avec verres colorés ornés d'or"
+              loading="lazy"
+            />
+            <div class="bento-card__overlay">
+              <span class="bento-card__badge">Art de Recevoir</span>
+              <h3>Rituel du Thé &amp; Sniwa de Cuivre</h3>
+              <p>Accords parfaits avec notre Kalb El Louz, Samsa au sésame doré et Baklawa Sniwa découpée minute.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION TERROIRS & CITÉS D'ALGÉRIE -->
+    <section class="section terroirs" id="terroirs">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <span class="section-kicker">Voyage Patrimonial · ربوع الجزائر</span>
+            <h2 class="section-title">Quatre Cités, Quatre <em>Traditions Pâtissières</em></h2>
+          </div>
+          <p class="section-desc">
+            La richesse du gâteau traditionnel algérien puise sa noblesse dans la diversité de ses cités historiques et de ses oasis. Explorez les spécialités régionales qui inspirent notre carte.
+          </p>
+        </div>
+
+        <div class="terroirs__tabs reveal" role="tablist" aria-label="Régions pâtissières d'Algérie">
+          <button class="terroir-tab is-active" type="button" data-region="alger" role="tab" aria-selected="true">
+            <span class="terroir-tab__city">Alger · El Bahdja</span>
+            <span class="terroir-tab__sub">Dentelle d’amandes &amp; glaçage royal</span>
+          </button>
+          <button class="terroir-tab" type="button" data-region="constantine" role="tab" aria-selected="false">
+            <span class="terroir-tab__city">Constantine · Cirta</span>
+            <span class="terroir-tab__sub">Feuilletés noix, miel &amp; eau de rose</span>
+          </button>
+          <button class="terroir-tab" type="button" data-region="tlemcen" role="tab" aria-selected="false">
+            <span class="terroir-tab__city">Tlemcen · La Perle</span>
+            <span class="terroir-tab__sub">Finesse andalouse, amandes &amp; sésame</span>
+          </button>
+          <button class="terroir-tab" type="button" data-region="sahara" role="tab" aria-selected="false">
+            <span class="terroir-tab__city">Biskra &amp; Hauts-Plateaux</span>
+            <span class="terroir-tab__sub">Semoule dorée &amp; Deglet Nour</span>
+          </button>
+        </div>
+
+        <div class="terroir-showcase reveal" id="terroirShowcase" aria-live="polite">
+          <div class="terroir-showcase__img-wrap">
+            <img
+              id="terroirImg"
+              src="assets/images/mkhabez-rose.jpg"
+              alt="Pâtisseries fines algéroises : Mkhabez nacré orné d'une rose blanche, cornet pistache et kefta aux noix"
+            />
+          </div>
+          <div class="terroir-showcase__body">
+            <span class="terroir-showcase__tag" id="terroirTag">Tradition Citadine Algéroise</span>
+            <h3 class="terroir-showcase__title" id="terroirTitle">Alger la Blanche : L’Orfèvrerie de l’Amande</h3>
+            <p class="terroir-showcase__desc" id="terroirDesc">
+              Dans les demeures de la Casbah et des hauteurs d’Alger, le gâteau est une parure. Dziriettes finement plissées, Mkhabez au glaçage nacré fondant dit « Tilia », Arayech en étoile et Tcharak Msakar poudré de sucre glace incarnent la délicatesse des fêtes algéroises.
+            </p>
+            <ul class="terroir-showcase__specs" id="terroirSpecs">
+              <li><strong>Ingrédients rois :</strong> Amandes blanches mondées, zeste de citron de la Mitidja, eau de fleur d’oranger.</li>
+              <li><strong>Pièces emblématiques :</strong> Dziriettes, Mkhabez Royal, Tcharak Msakar, Makrout El Louz.</li>
+              <li><strong>Accord dégustation :</strong> Café turc à la goutte d’eau de fleur d’oranger (<em>Qahwa Mazhar</em>).</li>
+            </ul>
+            <a href="#collections" class="btn btn--primary" id="terroirFilterBtn" data-target-filter="algerois">
+              <span>Voir les créations d’Alger</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TÉMOIGNAGES CLIENTS -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="section-kicker">Paroles d’Hôtes · آراء زبائننا</span>
+          <h2 class="section-title">Ils Ont Choisi <em>Dar El Bahdja</em></h2>
+        </div>
+
+        <div class="reviews-grid reveal">
+          <blockquote class="review-card">
+            <div class="review-card__stars" aria-label="Note 5 sur 5">★★★★★</div>
+            <p class="review-card__quote">
+              « Nous avons commandé 180 boîtes personnalisées pour le mariage de ma fille à Hydra. Les Dziriettes et les Mkhabez nacrés étaient d’une fraîcheur et d’un moelleux dignes des grandes maisons d’autrefois. Aucun invité n’a laissé une miette. »
+            </p>
+            <footer class="review-card__author">
+              <strong>Meriem B.</strong>
+              <span>Hydra, Alger · Mariage &amp; Henné</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card">
+            <div class="review-card__stars" aria-label="Note 5 sur 5">★★★★★</div>
+            <p class="review-card__quote">
+              « Enfin une vraie Baklawa algérienne au beurre clarifié et aux amandes torréfiées qui n’est pas saturée de sucre ! Le parfum de fleur d’oranger véritable se sent dès l’ouverture de l’écrin. Livraison impeccable jusqu’à Oran. »
+            </p>
+            <footer class="review-card__author">
+              <strong>Karim &amp; Yasmine K.</strong>
+              <span>Oran · Écrin Prestige 24 pièces</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card">
+            <div class="review-card__stars" aria-label="Note 5 sur 5">★★★★★</div>
+            <p class="review-card__quote">
+              « Le Makrout El Louz fond littéralement en bouche avec cette pointe fraîche de zeste de citron comme le préparait ma grand-mère à la Casbah. Les coffrets cadeaux font un effet spectaculaire pour nos partenaires professionnels. »
+            </p>
+            <footer class="review-card__author">
+              <strong>Dr. Amine Z.</strong>
+              <span>Bab Ezzouar, Alger · Coffrets Entreprise</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION LA MAISON, SALONS & DEMANDE DE DEVIS ÉVÉNEMENTIEL -->
+    <section class="section contact-section" id="maison">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="maison-info reveal">
+            <span class="section-kicker">Nos Salons &amp; Atelier · دارنا في الجزائر</span>
+            <h2 class="section-title">Rendez-Visite à <em>La Maison</em></h2>
+            <p class="maison-info__lead">
+              Nos conseillères vous accueillent autour d’un thé à la menthe fraîche pour vos dégustations privées de mariage, commandes de l’Aïd ou coffrets diplomatiques et d’entreprise.
+            </p>
+
+            <div class="boutiques">
+              <div class="boutique-card">
+                <span class="boutique-card__tag">Boutique &amp; Salon de Dégustation</span>
+                <h3>Alger — Hydra</h3>
+                <p>18 Chemin Sidi Yahia, Hydra, 16035 Alger</p>
+                <p class="boutique-card__hours">Samedi – Jeudi : 09h00 – 20h00 · Vendredi : 14h30 – 20h30</p>
+              </div>
+
+              <div class="boutique-card">
+                <span class="boutique-card__tag">Atelier de Fabrication &amp; Retrait</span>
+                <h3>Alger Est — Bab Ezzouar</h3>
+                <p>Quartier d’Affaires, Boulevard de l’ALN, Bab Ezzouar, Alger</p>
+                <p class="boutique-card__hours">Retrait commandes sur-mesure &amp; départs coursiers 58 Wilayas</p>
+              </div>
+            </div>
+
+            <div class="maison-plate-banner">
+              <img src="assets/images/plateau-hilal-cuivre.jpg" alt="Plateau traditionnel algérien en cuivre ciselé en forme de croissant Hilal" loading="lazy" />
+              <div>
+                <strong>Service Conciergerie &amp; Cadeaux d’Affaires</strong>
+                <p>Gravure de logo sur ruban, plateaux en cuivre dinandier artisanal en consigne ou à l’achat.</p>
+                <span class="maison-phone">+213 (0) 23 54 88 16 · contact@darelbahdja.dz</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulaire Devis Événementiel / Commande Spéciale -->
+          <div class="quote-box reveal reveal--delay" id="devis-evenement">
+            <span class="quote-box__kicker">Réceptions, Mariages &amp; Commandes Spéciales</span>
+            <h3 class="quote-box__title">Demander un Devis Personnalisé</h3>
+            <p class="quote-box__sub">Réponse détaillée sous 24h par notre cheffe pâtissière.</p>
+
+            <form id="eventQuoteForm" class="quote-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="quoteName">Nom complet *</label>
+                  <input type="text" id="quoteName" name="name" required placeholder="Ex. : Yasmine Benali" />
+                </div>
+                <div class="form-field">
+                  <label for="quotePhone">Téléphone (Algérie / International) *</label>
+                  <input type="tel" id="quotePhone" name="phone" required placeholder="Ex. : 0550 12 34 56" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="quoteWilaya">Wilaya de livraison *</label>
+                  <select id="quoteWilaya" name="wilaya" required>
+                    <option value="16 - Alger">16 - Alger</option>
+                    <option value="09 - Blida">09 - Blida</option>
+                    <option value="31 - Oran">31 - Oran</option>
+                    <option value="25 - Constantine">25 - Constantine</option>
+                    <option value="13 - Tlemcen">13 - Tlemcen</option>
+                    <option value="15 - Tizi Ouzou">15 - Tizi Ouzou</option>
+                    <option value="06 - Béjaïa">06 - Béjaïa</option>
+                    <option value="19 - Sétif">19 - Sétif</option>
+                    <option value="23 - Annaba">23 - Annaba</option>
+                    <option value="42 - Tipaza">42 - Tipaza</option>
+                    <option value="35 - Boumerdès">35 - Boumerdès</option>
+                    <option value="Autre Wilaya (58 Wilayas)">Autre Wilaya (Livraison Nationale)</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="quoteEvent">Nature de l’événement *</label>
+                  <select id="quoteEvent" name="event" required>
+                    <option value="Mariage & Boîtes d'invités">Mariage &amp; Boîtes d’invités</option>
+                    <option value="Fiançailles (Khotba) / Henné">Fiançailles (Khotba) / Henné</option>
+                    <option value="Plateaux Aïd & Fêtes Familiales">Plateaux Aïd &amp; Fêtes Familiales</option>
+                    <option value="Coffrets Entreprise & Protocole">Coffrets Entreprise &amp; Protocole</option>
+                    <option value="Boîtes Mariage Personnalisées">Boîtes Mariage Personnalisées</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="quoteGuests">Nombre estimé de pièces / coffrets</label>
+                  <input type="number" id="quoteGuests" name="quantity" min="10" step="10" value="100" />
+                </div>
+                <div class="form-field">
+                  <label for="quoteDate">Date souhaitée</label>
+                  <input type="date" id="quoteDate" name="date" />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="quoteMessage">Vos préférences (variétés, couleurs du glaçage, initiales…)</label>
+                <textarea id="quoteMessage" name="message" rows="3" placeholder="Précisez les gâteaux souhaités (Dziriettes, Mkhabez ivoire et or, Baklawa Royale...)"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full">
+                <span>Envoyer ma Demande de Devis</span>
+              </button>
+
+              <div class="form-feedback" id="quoteFeedback" hidden role="status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE LUXE -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#accueil" class="brand brand--footer">
+            <span class="brand__emblem" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M24 3L29 13.5L40.5 11L34.5 21L45 24L34.5 27L40.5 37L29 34.5L24 45L19 34.5L7.5 37L13.5 27L3 24L13.5 21L7.5 11L19 13.5L24 3Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+                <circle cx="24" cy="24" r="7.5" stroke="currentColor" stroke-width="1.2"/>
+                <circle cx="24" cy="24" r="2.2" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__name">Dar El Bahdja</span>
+              <span class="brand__sub">Haute Pâtisserie Algérienne · <span lang="ar" dir="rtl">دار البهجة</span></span>
+            </span>
+          </a>
+          <p class="footer__desc">
+            Maison artisanale dédiée à la préservation et au rayonnement de la haute pâtisserie traditionnelle algérienne. Façonnée à la main à Alger avec les fruits secs, miels et eaux florales les plus nobles du terroir.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h4>Créations</h4>
+          <ul>
+            <li><a href="#collections" data-footer-filter="algerois">Joyaux d’Alger</a></li>
+            <li><a href="#collections" data-footer-filter="miel">Baklawa &amp; Miels</a></li>
+            <li><a href="#collections" data-footer-filter="amandes">Amandes &amp; Sucre Glace</a></li>
+            <li><a href="#collections" data-footer-filter="coffrets">Coffrets Prestige</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>La Maison</h4>
+          <ul>
+            <li><a href="#savoir-faire">Notre Savoir-Faire</a></li>
+            <li><a href="#atelier-coffret">Coffret Sur-Mesure</a></li>
+            <li><a href="#mariages">Mariages &amp; Khotba</a></li>
+            <li><a href="#terroirs">Terroirs d’Algérie</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Service Client</h4>
+          <ul>
+            <li><span>Livraison 58 Wilayas</span></li>
+            <li><span>Paiement à la livraison ou CIB / Edahabia</span></li>
+            <li><span>Hydra &amp; Bab Ezzouar, Alger</span></li>
+            <li><span>Ouvert 7j/7 · 09h00 – 20h00</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="currentYear">2026</span> Dar El Bahdja · Tous droits réservés · Artisanat d’Algérie 🇩🇿</p>
+        <p class="footer__motto" lang="ar" dir="rtl">صُنع بحب وإتقان في الجزائر العاصمة</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODALE DE DÉTAIL D'UN GÂTEAU (FICHE DÉGUSTATION) -->
+  <div class="modal-backdrop" id="productModal" hidden aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" id="modalCloseBtn" type="button" aria-label="Fermer la fiche dégustation">✕</button>
+      <div class="modal__grid">
+        <div class="modal__media">
+          <img id="modalImg" src="" alt="" />
+          <span class="modal__origin-badge" id="modalOrigin"></span>
+        </div>
+        <div class="modal__body">
+          <div class="modal__header">
+            <span class="modal__arabic" id="modalArabic" lang="ar" dir="rtl"></span>
+            <h3 class="modal__title" id="modalTitle"></h3>
+            <p class="modal__subtitle" id="modalSubtitle"></p>
+          </div>
+
+          <p class="modal__description" id="modalDesc"></p>
+
+          <div class="modal__details">
+            <div class="modal__detail-item">
+              <span class="modal__detail-label">Ingrédients Nobles</span>
+              <p id="modalIngredients"></p>
+            </div>
+            <div class="modal__detail-item">
+              <span class="modal__detail-label">Accord Thé &amp; Café</span>
+              <p id="modalPairing"></p>
+            </div>
+            <div class="modal__detail-item">
+              <span class="modal__detail-label">Conservation</span>
+              <p id="modalShelf"></p>
+            </div>
+          </div>
+
+          <div class="modal__purchase">
+            <div class="modal__format-select">
+              <label for="modalFormat">Format :</label>
+              <select id="modalFormat"></select>
+            </div>
+            <div class="modal__qty-row">
+              <div class="qty-control">
+                <button type="button" id="modalQtyMinus" aria-label="Diminuer la quantité">−</button>
+                <span id="modalQtyValue">1</span>
+                <button type="button" id="modalQtyPlus" aria-label="Augmenter la quantité">+</button>
+              </div>
+              <button type="button" class="btn btn--primary" id="modalAddBtn">
+                <span>Ajouter — <strong id="modalTotalBtnPrice"></strong></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TIROIR PANIER & COMMANDE RAPIDE -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Votre panier gourmand" aria-hidden="true">
+    <div class="cart-drawer__header">
+      <div>
+        <span class="cart-drawer__kicker">Votre Sélection</span>
+        <h2 class="cart-drawer__title">Panier Gourmand</h2>
+      </div>
+      <button type="button" class="cart-drawer__close" id="cartCloseBtn" aria-label="Fermer le panier">✕</button>
+    </div>
+
+    <div class="cart-drawer__shipping-bar">
+      <p id="freeShippingText">Livraison offerte dès <strong>8 000 DA</strong> d’achat</p>
+      <div class="shipping-progress">
+        <div class="shipping-progress__fill" id="freeShippingFill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="cart-drawer__body" id="cartItemsContainer"></div>
+
+    <!-- Formulaire finalisation commande dans le tiroir -->
+    <div class="cart-drawer__footer" id="cartFooter">
+      <div class="cart-summary">
+        <div class="cart-summary__line">
+          <span>Sous-total</span>
+          <span id="cartSubtotal">0 DA</span>
+        </div>
+        <div class="cart-summary__line">
+          <span>Livraison soignée</span>
+          <span id="cartShipping">600 DA</span>
+        </div>
+        <div class="cart-summary__line cart-summary__line--total">
+          <span>Total à régler</span>
+          <strong id="cartTotal">0 DA</strong>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn--primary btn--full" id="openCheckoutBtn">
+        <span>Finaliser la Commande</span>
+      </button>
+
+      <form class="checkout-mini" id="checkoutForm" hidden novalidate>
+        <h3 class="checkout-mini__title">Coordonnées de Livraison</h3>
+        <input type="text" id="chkName" required placeholder="Votre nom et prénom *" />
+        <input type="tel" id="chkPhone" required placeholder="Téléphone mobile (ex: 0555 00 00 00) *" />
+        <select id="chkWilaya" required>
+          <option value="16 - Alger">16 - Alger (Coursier Jour-même)</option>
+          <option value="09 - Blida">09 - Blida</option>
+          <option value="31 - Oran">31 - Oran</option>
+          <option value="25 - Constantine">25 - Constantine</option>
+          <option value="13 - Tlemcen">13 - Tlemcen</option>
+          <option value="15 - Tizi Ouzou">15 - Tizi Ouzou</option>
+          <option value="06 - Béjaïa">06 - Béjaïa</option>
+          <option value="19 - Sétif">19 - Sétif</option>
+          <option value="23 - Annaba">23 - Annaba</option>
+          <option value="42 - Tipaza">42 - Tipaza</option>
+          <option value="35 - Boumerdès">35 - Boumerdès</option>
+          <option value="Autre Wilaya">Autre Wilaya (58 Wilayas)</option>
+        </select>
+        <input type="text" id="chkAddress" required placeholder="Adresse précise ou commune *" />
+        <select id="chkPayment">
+          <option value="Paiement à la livraison (Espèces)">Paiement à la livraison (Espèces)</option>
+          <option value="Carte CIB / Edahabia">Carte CIB / Edahabia</option>
+          <option value="Retrait en Boutique (Hydra / Bab Ezzouar)">Retrait en Boutique (Hydra / Bab Ezzouar)</option>
+        </select>
+        <div class="checkout-mini__actions">
+          <button type="button" class="btn btn--outline" id="cancelCheckoutBtn">Retour</button>
+          <button type="submit" class="btn btn--primary">Confirmer la commande</button>
+        </div>
+      </form>
+
+      <div class="order-confirmed" id="orderConfirmedBox" hidden role="status"></div>
+    </div>
+  </aside>
+
+  <!-- Notification Toast -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
